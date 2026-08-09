@@ -504,6 +504,19 @@ p { margin-top: 0; }
 
 .featured .project-art { min-height: 390px; }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
 .art-label {
   position: relative;
   z-index: 2;
