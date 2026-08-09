@@ -1,719 +1,892 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title> My Portfolio Website </title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rancy Chepchirchir — AI researcher, data scientist, and quantitative finance practitioner working across trustworthy AI, financial machine learning, computer vision, NLP, and scientific machine learning." />
+  <meta name="theme-color" content="#f5f1e8" />
+  <title>Rancy Chepchirchir — AI Researcher & Data Scientist</title>
 
-    <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap" rel="stylesheet">
 
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js" integrity="sha384-OgVRvuATP1z7JjHLkuOU7Xw704+h835Lr+6QL9UvYjZE3Ipu6Tp75j7Bh/kR0JKI" crossorigin="anonymous"></script>
-    <script src="skills-diagram.coderbits.js"></script>
-
-        <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.0.0/animate.min.css" />
-
-      </head>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
 
 <body>
-    <section id="nav-bar">
-        <nav class="navbar navbar-expand-lg navbar-light bg-light sticky">
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Rancy Chepchirchir home">
+        <span>Rancy</span><em>.</em>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#recognition">Recognition</a>
+        <a href="#publications">Publications</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="command-trigger" type="button" aria-label="Open command palette" title="Open command palette">⌘K</button>
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <span class="theme-icon" aria-hidden="true">◐</span>
         </button>
-            <div class="collapse navbar-collapse" id="navbarNav", style='background-color:#050606 !important; color:#ffff; '>
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link " href="#publications">Projects</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link " href="#certs">Certificates</a>
-                    </li>
-                </ul>
-                <div class="abc">
-                    <ul class="navbar-nav mr-auto">
-                        <li class="nav-item">
-                            <a class="nav-link" href="https://github.com/RancyChepchirchir">GitHub</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="https://www.linkedin.com/in/rancy-chepchirchir-06321341/">LinkedIn</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link " href="https://medium.com/@kosgeyrancy2">Medium</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link " href="https://www.hackerrank.com/kosgeyrancy2">HackerRank</a>
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
-        </nav>
-    </section>
-    <!--Slider-->
-    <div id="slider">
-        <div id="headerSlider" class="carousel slide" data-ride="carousel" style='background-color:#050606 !important; color:#ffff; '>
-            <ol class="carousel-indicators", style='background-color:#050606 !important; color:#ffff; '>
-                <li data-target="#headerSlider" data-slide-to="0" class="active"></li>
-                <li data-target="#headerSlider" data-slide-to="1"></li>
-                <li data-target="#headerSlider" data-slide-to="2"></li>
-            </ol>
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <img class="d-block img-fluid" src="assets/img3.jpg" alt="First slide">
-                    <div class="carousel-caption">
-                        <h1>Hi,<span class="decorate"> Rancy Here! </span> </h1>
-                    </div>
-                </div>
-                <div class="carousel-item">
-                    <img class="d-block img-fluid" src="assets/img_apr_17.jpg" alt="Second slide">
-                    <div class="carousel-caption">
-                        <h1> To Be or Not To Be ...  </h1>
-                    </div>
-                </div>
-                <div class="carousel-item">
-                    <img class="d-block img-fluid" src="assets/img16.jpg" alt="Third slide">
-                    <div class="carousel-caption">
-                        <h1> It's Passion That's Led Us Here ...  </h1>
-                    </div>
-                </div>
-            </div>
-            <a class="carousel-control-prev" href="#headerSlider" role="button" data-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="sr-only">Previous</span>
-            </a>
-            <a class="carousel-control-next" href="#headerSlider" role="button" data-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="sr-only">Next</span>
-            </a>
-        </div>
-
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+          <span class="sr-only">Menu</span>
+        </button>
+      </div>
     </div>
 
-<style>
-.img-fluid {
-  opacity: 0.6;
-}
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#recognition">Recognition</a>
+      <a href="#publications">Publications</a>
+      <a href="#writing">Writing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-.carousel-caption {
-  font-weight: bold !important;
-  font-family: cursive;
-  font-size: 60px !important;
-}
+  <main id="main">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">AI · DATA SCIENCE · QUANTITATIVE FINANCE</p>
+        <h1>I build intelligent systems for problems where <em class="uncertainty-word">uncertainty matters.</em></h1>
 
-h1 {
-  font-size: 60px !important;
-  font-weight: bold !important;
-}
-</style>
-    <!--About-->
-    <section id="about", style='background-color:#050606 !important; color:#ffff; '>
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6">
-                    <br>
-                    <div class="about-content", style='background-color:#050606 !important; color:#ffff; '>
-                        <h1> Student of Stoicism :) </h1>
-                        <br><br>
-                        To live for me is all about the big picture. Over the last 10 years, I've developed a passion for programming and automating 
-                        everyday tasks. I am always trying to be logical while generating simple, implementable solutions to complex problems. Recently, 
-                        I have been fascinated by the increasingly quantitative nature of decision-making; I have made it my mission to stay up-to-date 
-                        with AI tools and techniques of doing stuff. Cheers!
+        <p class="hero-lede">
+          I’m <strong>Rancy Chepchirchir</strong> — an AI researcher, data scientist and quantitative
+          finance practitioner working across trustworthy AI, financial machine learning,
+          scientific machine learning, computer vision and NLP.
+        </p>
 
-                        <br><br> Facebook : 
-                        <a href="https://www.facebook.com/profile.php?id=100087553836210" class="fa fa-facebook"></a>
-                        <br><br> Twitter : 
-                        <a href="https://twitter.com/rancy17" class="fa fa-twitter"></a>
-                        <br><br> Instagram : 
-                        <a href="https://www.instagram.com/rancy_reads/" class="fa fa-instagram"></a>
-                        <br><br> Wordpress : 
-                        <a href="https://rancychep.wordpress.com/" class="fa fa-wordpress"></a>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#research">Explore my work <span>→</span></a>
+          <a class="button button-ghost" href="assets/Rancy_Chepchirchir_CV.pdf" target="_blank" rel="noreferrer">Download CV <span>↓</span></a>
+          <a class="text-link" href="https://github.com/RancyChepchirchir" target="_blank" rel="noreferrer">
+            GitHub <span>↗</span>
+          </a>
+          <a class="text-link" href="https://scholar.google.com/citations?hl=en&user=T390KrMAAAAJ" target="_blank" rel="noreferrer">
+            Google Scholar <span>↗</span>
+          </a>
+        </div>
+      </div>
 
-                        <br><br>
-                        WorldQuant University : MS, Fin Engineering · (2018 - 2020)
-                        <br><br>
-                        Strathmore University : MS, Mathematical Finance · (2017 - 2019)
-                        <br><br>
-                        Strathmore University : BBS, Financial Economics · (2011 - 2015)
-                    </div>
-                </div>
-            </div>
+
+      <div class="hero-math" aria-hidden="true">
+        <span class="m1">∂V/∂t</span>
+        <span class="m2">Σ</span>
+        <span class="m3">P(y|x)</span>
+        <span class="m4">∇θ</span>
+        <span class="m5">E[X]</span>
+        <span class="m6">σ²</span>
+      </div>
+
+      <div class="hero-visual reveal">
+        <figure class="portrait-wrap">
+          <img src="assets/rancy.jpg" alt="Portrait of Rancy Chepchirchir" />
+          <figcaption>
+            <span class="status-dot"></span>
+            Open to research & technical collaborations
+          </figcaption>
+        </figure>
+
+        <div class="hero-note">
+          <span>Currently thinking about</span>
+          <p>Trustworthy AI, foundation models, uncertainty, financial event sequences & model governance.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="research-thread">
+      <div class="section-shell research-thread-inner reveal">
+        <p class="eyebrow">THE THREAD</p>
+        <p>
+          Different domains. Same question: how do we build intelligent systems that remain
+          useful, interpretable and reliable when uncertainty is part of the problem?
+        </p>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="research">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">SELECTED RESEARCH</p>
+          <h2>Questions worth <em>staying with.</em></h2>
+        </div>
+        <p>
+          Research spanning quantitative finance, trustworthy machine learning and
+          AI systems that must operate under uncertainty.
+        </p>
+      </div>
+
+      <div class="research-list">
+        <article class="research-row reveal">
+          <div class="research-index">01</div>
+          <div class="research-main">
+            <div class="tags"><span>Computer Vision</span><span>Trustworthy AI</span><span>Deep Learning</span></div>
+            <h3>Exploring Deepfake Detection: A Comparative Analysis</h3>
+            <p>
+              A comparative investigation of deepfake detection architectures, examining how
+              different deep-learning approaches perform on manipulated-media classification and
+              what their trade-offs imply for robust, trustworthy detection systems.
+            </p>
+          </div>
+          <a class="round-link" href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.174918233.32766378/v1" target="_blank" rel="noreferrer" aria-label="Read deepfake detection paper">↗</a>
+        </article>
+
+        <article class="research-row reveal">
+          <div class="research-index">02</div>
+          <div class="research-main">
+            <div class="tags"><span>Medical AI</span><span>Computer Vision</span><span>Domain Adaptation</span></div>
+            <h3>Generative Style Transfer for MRI Image Segmentation</h3>
+            <p>
+              Brain-tumour segmentation for Sub-Saharan African MRI data, combining nnU-Net,
+              cross-domain evaluation and generative style-transfer augmentation to improve
+              robustness under lower-resource imaging conditions.
+            </p>
+          </div>
+          <a class="round-link" href="https://arxiv.org/abs/2501.04734" target="_blank" rel="noreferrer" aria-label="Read MRI segmentation research">↗</a>
+        </article>
+
+        <article class="research-row reveal">
+          <div class="research-index">03</div>
+          <div class="research-main">
+            <div class="tags"><span>Quant Finance</span><span>High-Frequency Data</span></div>
+            <h3>High-Frequency Covariance Estimation & Portfolio Optimisation</h3>
+            <p>
+              Studying covariance estimation under market microstructure noise and evaluating
+              estimators from the portfolio-selection perspective, including QMLE and
+              high-frequency return constructions.
+            </p>
+          </div>
+          <a class="round-link" href="https://academicjournals.org/journal/JEIF/article-in-press-abstract/currency_portfolio_optimization_with_an_innovative_covariance_matrix_estimator_qmle" target="_blank" rel="noreferrer" aria-label="Read covariance research">↗</a>
+        </article>
+
+        <article class="research-row reveal">
+          <div class="research-index">04</div>
+          <div class="research-main">
+            <div class="tags"><span>Scientific ML</span><span>Derivatives</span></div>
+            <h3>Neural Operators & Physics-Informed Methods for Option Pricing</h3>
+            <p>
+              Comparing PINNs, DeepONets and classical finite-difference methods for derivative
+              pricing, with particular interest in American options, PDE constraints and
+              uncertainty-aware approximation.
+            </p>
+          </div>
+          <a class="round-link" href="https://github.com/RancyChepchirchir" target="_blank" rel="noreferrer" aria-label="View option pricing work">↗</a>
+        </article>
+
+        <article class="research-row reveal">
+          <div class="research-index">05</div>
+          <div class="research-main">
+            <div class="tags"><span>Econometrics</span><span>Commodity Markets</span></div>
+            <h3>Commodity Futures & Spot-Market Volatility</h3>
+            <p>
+              Empirical analysis of futures introduction and spot volatility across agricultural
+              commodities and markets using ARCH, GARCH and EGARCH modelling.
+            </p>
+          </div>
+          <a class="round-link" href="https://pubs.sciepub.com/jfe/5/3/1/" target="_blank" rel="noreferrer" aria-label="Read commodity research">↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects-bg" id="projects">
+      <div class="section-shell section-block">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">FEATURED WORK</p>
+            <h2>Research that <em>becomes systems.</em></h2>
+          </div>
+          <p>
+            A curated selection of systems, experiments and research prototypes rather
+            than an exhaustive repository list.
+          </p>
         </div>
 
+        <div class="project-evidence-note reveal">
+          <span>RESEARCH EVIDENCE</span>
+          <p>Selected cards expose methods, measured results and model behaviour directly — not just project descriptions.</p>
+        </div>
+
+        <div class="project-grid project-grid-v25">
+          <article class="project-card project-exhibit featured reveal">
+            <div class="project-art art-deepfake" aria-hidden="true">
+              <span class="art-label">VISION / 01</span>
+              <div class="scan-frame"><div class="scan-eye"></div></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Deep Learning</span><span>Trustworthy AI</span><span>Vision</span></div>
+              <h3>Deepfake Detection</h3>
+              <p>
+                Comparative deep-learning research on manipulated-media detection, asking not only
+                whether a detector performs well, but what architecture choices mean for robust deployment.
+              </p>
+              <div class="evidence-strip">
+                <div><strong>3</strong><span>architecture families</span></div>
+                <div><strong>CNN</strong><span>spatial evidence</span></div>
+                <div><strong>RNN / ViT</strong><span>temporal & patch representations</span></div>
+              </div>
+              <div class="mini-architecture" aria-label="Deepfake detection workflow">
+                <span>Video</span><i>→</i><span>Frames</span><i>→</i><span>Representation</span><i>→</i><span>Real / Fake</span>
+              </div>
+              <a href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.174918233.32766378/v1" target="_blank" rel="noreferrer">Read paper <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-exhibit reveal">
+            <div class="project-art art-medical" aria-hidden="true">
+              <span class="art-label">MEDICAL AI / 02</span>
+              <div class="brain-map"></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>nnU-Net</span><span>MRI</span><span>Domain Adaptation</span></div>
+              <h3>Brain Tumour Segmentation</h3>
+              <p>
+                Glioma segmentation under domain shift, combining nnU-Net experiments with
+                generative style-transfer augmentation for Sub-Saharan African MRI data.
+              </p>
+              <div class="metric-caption"><span>DICE COEFFICIENT</span><small>higher is better · selected experimental results</small></div>
+              <div class="metric-panel">
+                <div><span>Whole tumour</span><strong>0.659</strong><meter min="0" max="1" value=".659"></meter></div>
+                <div><span>Tumour core</span><strong>0.629</strong><meter min="0" max="1" value=".629"></meter></div>
+                <div><span>Enhancing</span><strong>0.819</strong><meter min="0" max="1" value=".819"></meter></div>
+              </div>
+              <a href="https://arxiv.org/abs/2501.04734" target="_blank" rel="noreferrer">Read paper <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card project-exhibit option-lab reveal">
+            <div class="project-body option-lab-copy">
+              <div class="project-meta"><span>PINNs</span><span>DeepONets</span><span>PDEs</span></div>
+              <h3>Option Pricing Laboratory</h3>
+              <p>
+                A small interactive bridge between classical quantitative finance and scientific
+                machine learning. Change the market assumptions and watch the Black–Scholes
+                European call benchmark respond.
+              </p>
+              <div class="option-result">
+                <span>MODEL PRICE</span>
+                <strong id="option-price">—</strong>
+                <small>European call · Black–Scholes benchmark</small>
+              </div>
+              <div class="equation-chip" aria-label="Black Scholes partial differential equation">
+                <span>BLACK–SCHOLES PDE</span>
+                <code>Vₜ + ½σ²S²Vₛₛ + rSVₛ − rV = 0</code>
+              </div>
+              <p class="option-note">
+                The live calculator uses the closed-form European call benchmark; my broader work
+                compares classical numerical solvers with PINNs and neural operators for PDE-based pricing.
+              </p>
+            </div>
+
+            <div class="option-controls" aria-label="Interactive option pricing controls">
+              <label>
+                <span>Spot price <output id="spot-output">180</output></span>
+                <input id="spot" type="range" min="80" max="260" value="180" step="1">
+              </label>
+              <label>
+                <span>Strike <output id="strike-output">170</output></span>
+                <input id="strike" type="range" min="80" max="260" value="170" step="1">
+              </label>
+              <label>
+                <span>Volatility <output id="vol-output">28%</output></span>
+                <input id="vol" type="range" min="5" max="80" value="28" step="1">
+              </label>
+              <label>
+                <span>Maturity <output id="time-output">1.0 yr</output></span>
+                <input id="time" type="range" min="1" max="30" value="10" step="1">
+              </label>
+              <label>
+                <span>Risk-free rate <output id="rate-output">4.0%</output></span>
+                <input id="rate" type="range" min="0" max="12" value="4" step=".25">
+              </label>
+
+              <div class="price-curve" aria-hidden="true">
+                <svg viewBox="0 0 500 170" preserveAspectRatio="none">
+                  <line x1="0" y1="145" x2="500" y2="145"></line>
+                  <path id="option-curve" d=""></path>
+                  <circle id="option-point" cx="250" cy="80" r="5"></circle>
+                </svg>
+                <div class="curve-caption"><span>Lower spot</span><span>Current S</span><span>Higher spot</span></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art art-language" aria-hidden="true">
+              <span class="art-label">NLP / 04</span>
+              <div class="language-stack"><span>SWAHILI</span><span>KSL</span><span>NLP</span><span>AFRICA</span></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>NLP</span><span>Sign Language</span><span>Low-resource AI</span></div>
+              <h3>African Language & Sign-Language AI</h3>
+              <p>Applied NLP and visual-language work including Kenyan Sign Language and Swahili.</p>
+              <a href="https://github.com/RancyChepchirchir/Kenyan-Sign-Language" target="_blank" rel="noreferrer">View project <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art art-sequence" aria-hidden="true">
+              <span class="art-label">FOUNDATION MODELS / 05</span>
+              <div class="sequence-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Transformers</span><span>Event Data</span><span>Uncertainty</span></div>
+              <h3>Sequential Foundation Models</h3>
+              <p>Representation learning for financial event streams and uncertainty-aware decisions.</p>
+              <a href="#contact">Discuss research <span>↘</span></a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-art art-codex" aria-hidden="true">
+              <span class="art-label">SYSTEMS / 06</span>
+              <div class="codex-mark">C</div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Next.js</span><span>PostgreSQL</span><span>Knowledge Systems</span></div>
+              <h3>Codex — Personal Knowledge OS</h3>
+              <p>A personal library and knowledge system for books, notes, ideas, search and AI-assisted retrieval.</p>
+              <a href="https://github.com/RancyChepchirchir" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
     </section>
-    <section id="publications", style='background-color:#050606 !important; color:#ffff; '>
-        <div class="container p-0">
-            <h1>Projects</h1>
-            <div class="row portfolio-row justify-content-center">
-                <div class="col-12 col-md-5">
-                    <div class="text-center">
-                        <a target="_blank" class="title-linkk" href="#">
-                            <h5> Credit Scoring Model </h5>
-                        </a>
-                        <p class="project-des">
-                            <br>
-                            If presented with two customers with their respective profiles, how do you determine who will get a loan? The goal of this project 
-                            was to build a model that lenders can use to help make the best financial decisions regarding the customers to lend and those 
-                            not to lend. Therefore, the main goal is to build a state-of-the-art credit scoring model by predicting the probability that 
-                            somebody will experience financial distress in the next two years. This is a binary classification problem with classes; 0 : 
-                            Not deliquent & 1: Deliquency (Kaggle Challenge). 
-                            
-                            <br><br>Algorithms : Logistic Regression, Random Forest, Decision Trees and k-Nearest Neighbors
-                        </p>
-                        <div class="row">
-                            <a target="_blank" href="#">
-                                <img class="portfolio-img" src="assets/credit_score.png">
-                            </a>
-                        </div>
-                        <div class="row">
-                            <div class="col-6 text-center">
-                                <a target="_blank" href="#" class="button">Blog Post</a>
-                            </div>
-                            <div class="col-6 text-center">
-                                <a target="_blank" href="#" class="button">Credit Score App</a>
 
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-5">
-                    <div class="text-center">
-                        <a target="_blank" class="title-linkk" href="#">
-                            <h5> Face Detection App </h5>
-                        </a>
-                        <p class="project-des">
-                            
-                           <br>
-                           How can the task of face detection be achieved? On this topic, earlier studies have proposed a framework for face detection 
-                           based on multi-task cascaded CNNs. Experimental results and my other proposed framework show that my MTCNN techniques 
-                           consistently outperform most of the main techniques. The second experiment is likewise accomplished using the Haar cascade
-                           set of rules on my dataset.
+    <section class="section-shell section-block about-grid" id="about">
+      <div class="about-intro reveal">
+        <p class="eyebrow">ABOUT</p>
+        <h2>Numbers taught me precision.<br><em>AI taught me uncertainty.</em></h2>
+      </div>
 
-                            <br><br>Algorithms : Convolutional Neural Network, MTCNN, Haar Cascade
-                        </p>
-                        <div class="row">
-                            <a target="_blank" href="#">
-                                <img class="portfolio-img" src="assets/face_detected.png">
-                            </a>
-                        </div>
-                        <div class="row">
-                            <div class="col-6 text-center">
-                                <a target="_blank" href="#" class="button">Blog Post</a>
+      <div class="about-copy reveal">
+        <p class="large-copy">
+          My path into AI began in financial economics and mathematical finance, where uncertainty
+          is not a nuisance to remove but a quantity to model.
+        </p>
+        <p>
+          That perspective still shapes how I approach machine learning: I care about what a model
+          predicts, but also why it predicts it, how reliable that prediction is, how it behaves when
+          the world changes, and what happens when people rely on it.
+        </p>
+        <p>
+          My work has moved through quantitative finance, data science, NLP, computer vision,
+          medical imaging and AI safety. Across those areas, the underlying question remains
+          surprisingly consistent: <strong>how do we build intelligent systems worthy of the
+          decisions we ask them to make?</strong>
+        </p>
 
-                            </div>
-                            <div class="col-6 text-center">
-                                <a target="_blank" href="#" class="button">Code</a>
-
-                            </div>
-                        </div>
-                    </div>
-                </div> 
-                                               
+        <div class="philosophy-note">
+          <span>OFF THE CLOCK</span>
+          <p>
+            Reader of philosophy and literature. Student of Stoicism by inclination.
+            Builder of personal knowledge systems by habit.
+          </p>
+        </div>
+      </div>
     </section>
 
-    <section id="certs">
-        <div class="container">
-            <br>
-            <h1>Courses & Certificates</h1>
-            <br><br><br>
-            <div class="row", style='background-color:#050606 !important; color:#ffff; '>
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.credly.com/earner/earned/badge/80d59928-4202-47ca-89bf-e6d5da96e7aa">
-                        <div class="img box">
-                            <img src="assets/WQU-MScFE-credly-badge-600px.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.credly.com/earner/earned/badge/80d59928-4202-47ca-89bf-e6d5da96e7aa">
-                        <h5> MSc Financial Engineering, WorldQuant University </h5>
-                    </a>
-                </div>
 
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.credly.com/org/wqu/badge/applied-data-science-ii-machine-learning-statistical-analysis">
-                        <div class="img box">
-                            <img src="assets/WQU_Credly_DataScience2.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.credly.com/org/wqu/badge/applied-data-science-ii-machine-learning-statistical-analysis">
-                        <h5> Applied Data Science II: Machine Learning & Statistical Análisis, WorldQuant University </h5>
-                    </a>
-                </div>
+    <section class="research-map-section" aria-labelledby="research-map-title">
+      <div class="section-shell section-block">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">HOW MY RESEARCH CONNECTS</p>
+            <h2 id="research-map-title">Different domains. <em>Recurring questions.</em></h2>
+          </div>
+          <p>
+            Hover or focus on a node to see the projects and ideas it connects to.
+            The common thread is reliability under uncertainty.
+          </p>
+        </div>
 
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.credly.com/org/wqu/badge/applied-data-science-i-scientific-computing-python">
-                        <div class="img box">
-                            <img src="assets/WQU_Credly_DataScience1.png" class="img-responsive">
+        <div class="research-map reveal" data-research-map>
+          <svg class="research-map-lines" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="500" y1="280" x2="185" y2="135"></line>
+            <line x1="500" y1="280" x2="815" y2="135"></line>
+            <line x1="500" y1="280" x2="180" y2="425"></line>
+            <line x1="500" y1="280" x2="820" y2="425"></line>
+            <line x1="500" y1="280" x2="500" y2="72"></line>
+            <line x1="500" y1="280" x2="500" y2="500"></line>
+          </svg>
 
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.credly.com/org/wqu/badge/applied-data-science-i-scientific-computing-python">
-                        <h5> Applied Data Science I: Scientific Computing & Python, WorldQuant University </h5>
-                    </a>
-                </div>
+          <button class="research-node node-core" data-map-key="core" type="button">
+            <span>Reliable AI</span><small>under uncertainty</small>
+          </button>
+          <button class="research-node node-top" data-map-key="foundation" type="button">
+            <span>Foundation Models</span><small>representation · sequences</small>
+          </button>
+          <button class="research-node node-left-top" data-map-key="vision" type="button">
+            <span>Trustworthy Vision</span><small>deepfakes · provenance</small>
+          </button>
+          <button class="research-node node-right-top" data-map-key="medical" type="button">
+            <span>Medical AI</span><small>MRI · domain shift</small>
+          </button>
+          <button class="research-node node-left-bottom" data-map-key="finance" type="button">
+            <span>Financial ML</span><small>risk · covariance · pricing</small>
+          </button>
+          <button class="research-node node-right-bottom" data-map-key="scientific" type="button">
+            <span>Scientific ML</span><small>PINNs · DeepONets · PDEs</small>
+          </button>
+          <button class="research-node node-bottom" data-map-key="governance" type="button">
+            <span>AI Safety & Governance</span><small>evaluation · oversight</small>
+          </button>
 
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.credly.com/earner/earned/badge/8e10e3c9-a4a9-415f-b482-7e00a763f41a">
-                        <div class="img box">
-                            <img src="assets/IDN_Emerging_Tech_-_Data_Sci_and_Analytics.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.credly.com/earner/earned/badge/8e10e3c9-a4a9-415f-b482-7e00a763f41a">
-                        <h5> Data Science & Analytics, IBM </h5>
-                    </a>
-                </div>
+          <aside class="research-map-panel" aria-live="polite">
+            <p class="map-panel-label">SELECT A THREAD</p>
+            <h3>Reliable AI under uncertainty</h3>
+            <p>
+              My projects move across finance, vision, language and medical imaging, but repeatedly
+              return to robustness, uncertainty, generalisation and trustworthy decision-making.
+            </p>
+            <a href="#research">Explore selected research <span>↘</span></a>
+          </aside>
+        </div>
+      </div>
+    </section>
 
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.datacamp.com/statement-of-accomplishment/track/36787da95193cc550cbb3fa40192a3cd8861c9ae">
-                        <div class="img box">
-                            <img src="assets/Python_Programmer.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.datacamp.com/statement-of-accomplishment/track/36787da95193cc550cbb3fa40192a3cd8861c9ae">
-                        <h5> Python Programmer, DataCamp </h5>
-                    </a>
-                </div>    
-                
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.datacamp.com/statement-of-accomplishment/track/7bdd9e76b5c7cbf8f99fd835e82b15f616d9a69e">
-                        <div class="img box">
-                            <img src="assets/Data_Scientist.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.datacamp.com/statement-of-accomplishment/track/7bdd9e76b5c7cbf8f99fd835e82b15f616d9a69e">
-                        <h5> Data Scientist, DataCamp </h5>
-                    </a>
-                </div>  
+    <section class="experience-bg" id="experience">
+      <div class="section-shell section-block">
+        <div class="section-heading inverse reveal">
+          <div>
+            <p class="eyebrow">EXPERIENCE & EDUCATION</p>
+            <h2>A deliberately <em>interdisciplinary</em> path.</h2>
+          </div>
+        </div>
 
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.datacamp.com/statement-of-accomplishment/track/353619cc561aebebfa86efc6505a177c286284b8">
-                        <div class="img box">
-                            <img src="assets/Data_Analyst.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.datacamp.com/statement-of-accomplishment/track/353619cc561aebebfa86efc6505a177c286284b8">
-                        <h5> Data Analyst, DataCamp </h5>
-                    </a>
-                </div> 
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <p class="timeline-year">Jan 2024 — Present</p>
+            <div>
+              <h3>Course Instructor</h3>
+              <p class="timeline-org">LinkedIn Learning</p>
+              <p>Technical education and applied data-science content, including Python for finance.</p>
+            </div>
+          </article>
 
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.credly.com/earner/earned/badge/28740b37-ac1c-4640-a7b4-2f8e3adf10b4">
-                        <div class="img box">
-                            <img src="assets/Python_Project_for_Data_Science.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.credly.com/earner/earned/badge/28740b37-ac1c-4640-a7b4-2f8e3adf10b4">
-                        <h5> Python Project for Data Science, IBM </h5>
-                    </a>
-                </div> 
+          <article class="timeline-item reveal">
+            <p class="timeline-year">Apr 2023 — Feb 2025</p>
+            <div>
+              <h3>Data Scientist · NLP</h3>
+              <p class="timeline-org">Derivation LLC</p>
+              <p>NLP systems, data applications, model development and applied machine-learning workflows.</p>
+            </div>
+          </article>
 
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://learn.365datascience.com/certificates/CC-60D5945599/">
-                        <div class="img box">
-                            <img src="assets/Python_Programmer365.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://learn.365datascience.com/certificates/CC-60D5945599/">
-                        <h5> Python Programmer Bootcamp, 365 Data Science </h5>
-                    </a>
-                </div> 
-                
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://learn.365datascience.com/certificates/CC-44361B67A7/">
-                        <div class="img box">
-                            <img src="assets/SQL_Tableau.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://learn.365datascience.com/certificates/CC-44361B67A7/">
-                        <h5> SQL + Tableau + Python, 365 Data Science </h5>
-                    </a>
-                </div> 
+          <article class="timeline-item reveal">
+            <p class="timeline-year">May 2024 — Jul 2025</p>
+            <div>
+              <h3>MSc Artificial Intelligence & Data Science · Distinction</h3>
+              <p class="timeline-org">University of Hull</p>
+              <p>Deepfake detection, deep learning, computer vision and trustworthy machine learning.</p>
+            </div>
+          </article>
 
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://learn.365datascience.com/certificates/CC-8CCD2A5C1A/">
-                        <div class="img box">
-                            <img src="assets/DL_Tensorflow.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://learn.365datascience.com/certificates/CC-8CCD2A5C1A/">
-                        <h5> Deep Learning with TensorFlow 2, 365 Data Science </h5>
-                    </a>
-                </div> 
+          <article class="timeline-item reveal">
+            <p class="timeline-year">2021 — 2022</p>
+            <div>
+              <h3>Financial & Research Analyst</h3>
+              <p class="timeline-org">Maitri Capital</p>
+              <p>Financial research, quantitative analysis and data-driven investment work.</p>
+            </div>
+          </article>
 
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://learn.365datascience.com/certificates/CC-00AE899D28/">
-                        <div class="img box">
-                            <img src="assets/ML_Python.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://learn.365datascience.com/certificates/CC-00AE899D28/">
-                        <h5> Machine Learning in Python, 365 Data Science </h5>
-                    </a>
-                </div> 
+          <article class="timeline-item reveal">
+            <p class="timeline-year">Apr 2018 — Jun 2020</p>
+            <div>
+              <h3>MSc Financial Engineering</h3>
+              <p class="timeline-org">WorldQuant University</p>
+              <p>Derivatives, econometrics, risk, portfolio theory and computational finance.</p>
+            </div>
+          </article>
 
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.linkedin.com/learning/paths/become-a-python-developer?u=85044065">
-                        <div class="img box">
-                            <img src="assets/Become_Python_Developer.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.linkedin.com/learning/paths/become-a-python-developer?u=85044065">
-                        <h5> Python Developer, Linkedin Learning </h5>
-                    </a>
-                </div> 
-                
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.linkedin.com/learning/paths/become-a-software-developer?u=85044065">
-                        <div class="img box">
-                            <img src="assets/Become_Software_Developer.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.linkedin.com/learning/paths/become-a-software-developer?u=85044065">
-                        <h5> Software Developer, Linkedin Learning </h5>
-                    </a>
-                </div> 
-                
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.linkedin.com/learning/paths/become-a-data-scientist?u=85044065">
-                        <div class="img box">
-                            <img src="assets/Become_Data_Scientist.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.linkedin.com/learning/paths/become-a-data-scientist?u=85044065">
-                        <h5> Data Scientist, Linkedin Learning </h5>
-                    </a>
-                </div> 
-                
-                <div class="col-md-3 profile-pic text-center">
-                    <a target="_blank" href="https://www.linkedin.com/learning/paths/become-an-aws-data-and-devops-specialist?u=85044065">
-                        <div class="img box">
-                            <img src="assets/AWS_DevOps_Specialist.png" class="img-responsive">
-                        </div>
-                    </a>
-                    <br>
-                    <a target="_blank" class="title-linkk" href="https://www.linkedin.com/learning/paths/become-an-aws-data-and-devops-specialist?u=85044065">
-                        <h5> AWS Data and DevOps Specialist, Linkedin Learning </h5>
-                    </a>
-                </div>                 
+          <article class="timeline-item reveal">
+            <p class="timeline-year">Jan 2011 — Jun 2015</p>
+            <div>
+              <h3>BBS Financial Economics</h3>
+              <p class="timeline-org">Strathmore University</p>
+              <p>Economics, finance, statistics and quantitative methods.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-                </div>
-                </section>
+    <section class="section-shell section-block interests">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">RESEARCH INTERESTS</p>
+          <h2>The recurring <em>threads.</em></h2>
+        </div>
+      </div>
 
-                <section id="tutorials", style='background-color:#050606 !important; color:#ffff; '>
-                    <div class="container p-0">
-                        <h1>Articles</h1>
-                        <div class="row portfolio-row justify-content-center">
-                            <div class="col-12 col-md-5">
-                                <div class="text-center">
-                                    <a target="_blank" class="title-linkk" href="http://pubs.sciepub.com/jfe/5/3/1/index.html#Figure4">
-                                        <h5>Effectiveness of Commodity Futures in Curbing Spot Volatility</h5>
-                                    </a>
-                                    <p class="project-des">
-                                        <br>This study examines the impact of introduction of futures trading on the spot price volatility in the commodity 
-                                        market. The paper considers the United States of America, South Africa and Ethiopian economies. Three commodities i.e. 
-                                        coffee, maize and wheat from New York Mercantile Exchange, South African Futures Exchange and Ethiopian Commodity 
-                                        Exchange are analyzed. ARCH LM test is used to check for heteroskedasticity and GARCH and EGARCH are used to check for 
-                                        the behavior of volatility for the pre- and post-futures periods. This paper has focused on the overlooked factor by 
-                                        earlier researchers, i.e. of economic-gap amongst countries, in looking at the impact of the futures trading on the 
-                                        spot price variation.
+      <div class="interest-cloud reveal">
+        <span>Trustworthy AI</span>
+        <span>AI Safety & Evaluation</span>
+        <span>Foundation Models</span>
+        <span>Financial Machine Learning</span>
+        <span>Scientific Machine Learning</span>
+        <span>Computer Vision</span>
+        <span>Natural Language Processing</span>
+        <span>Privacy-Preserving ML</span>
+        <span>Uncertainty Quantification</span>
+        <span>Model Governance</span>
+      </div>
+    </section>
 
-                                        <br><br> Keywords: derivatives, futures exchange, agricultural commodities, spot price volatility
-                                    </p>
-                                    <div class="row">
-                                        <a target="_blank" href="#">
-                                            <img class="portfolio-img" src="assets/vola.png">
-                                        </a>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col-12 text-center">
-                                            <a target="_blank" href="http://pubs.sciepub.com/jfe/5/3/1/index.html#Figure4" class="button btn portfolio-btn rounded-0"  style='background-color:#2FDEDB !important; color:#ffff; '>
-                                                <font style="vertical-align: inherit;">
-                                                    <font style="vertical-align: inherit;">Article</font></font></a>
+    <section class="writing-section" id="publications">
+      <div class="section-shell section-block">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">SELECTED PUBLICATIONS</p>
+            <h2>Research in <em>print.</em></h2>
+          </div>
+          <p>Selected papers spanning trustworthy AI, medical imaging and quantitative finance.</p>
+        </div>
 
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-12 col-md-5">
-                                <div class="text-center">
-                                    <a target="_blank" class="title-linkk" href="https://academicjournals.org/journal/JEIF/article-in-press-abstract/currency_portfolio_optimization_with_an_innovative_covariance_matrix_estimator_qmle">
-                                        <h5>Currency Portfolio Optimization With an Innovative Covariance Matrix Estimator (qmle)</h5>
-                                    </a>
-                                    <p class="project-des">
-                                      <br> With the advent of high frequency data, the sum of squared returns between trades which is the most common estimator, 
-                                      is biased by microstructure effects like bid-ask bounce thus the need to drop most of the data. Nonetheless, a number of 
-                                      alternative estimators that make efficient use of the available data have been developed. However, choosing an estimator is 
-                                      not trivial since the study of their relative merits focuses on the speed of convergence to their asymptotic distributions.  
-                                      The paper is an effort towards estimating a covariance matrix using high-frequency data (quadratic covariation) from the 
-                                      portfolio selection perspective. Covariance matrices based on intraday returns were constructed and evaluated.
+        <div class="writing-list">
+          <a class="writing-row reveal" href="https://academicjournals.org/journal/JEIF/article-in-press-abstract/currency_portfolio_optimization_with_an_innovative_covariance_matrix_estimator_qmle" target="_blank" rel="noreferrer">
+            <span class="writing-type">PAPER</span>
+            <strong>Currency Portfolio Optimization With an Innovative Covariance Matrix Estimator (QMLE)</strong>
+            <span class="writing-arrow">↗</span>
+          </a>
 
-                                       <br><br> Keywords: High Frequency Data, QMLE, Portfolio Optimization, Covariance Matrix
-                                    </p>
-                                    <div class="row">
-                                        <a target="_blank" href="#">
-                                            <img class="portfolio-img" src="assets/currency.png">
+          <a class="writing-row reveal" href="https://pubs.sciepub.com/jfe/5/3/1/" target="_blank" rel="noreferrer">
+            <span class="writing-type">PAPER</span>
+            <strong>Effectiveness of Commodity Futures in Curbing Spot Volatility</strong>
+            <span class="writing-arrow">↗</span>
+          </a>
 
-                                        </a>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col-12 text-center">
-                                            <a target="_blank" href="https://academicjournals.org/journal/JEIF/article-in-press-abstract/currency_portfolio_optimization_with_an_innovative_covariance_matrix_estimator_qmle" class="button btn portfolio-btn rounded-0"  style='background-color:#2FDEDB !important; color:#ffff; '>
-                                                <font style="vertical-align: inherit;">
-                                                    <font style="vertical-align: inherit;">Article</font></font></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+          <a class="writing-row reveal" href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.174918233.32766378/v1" target="_blank" rel="noreferrer">
+            <span class="writing-type">TECHRXIV</span>
+            <strong>Exploring Deepfake Detection: A Comparative Analysis</strong>
+            <span class="writing-arrow">↗</span>
+          </a>
 
-                            <div class="col-12 col-md-5">
-                                <div class="text-center">
-                                    <a target="_blank" class="title-linkk" href="#">
-                                        <h5>Weather Shocks and Commodity Spot Prices</h5>
-                                    </a>
-                                    <p class="project-des">
-                                        <br>
-                                        The study was conducted across three agricultural commodities, namely; corn, cotton and wheat against a number of weather 
-                                        variables, including; temperature, rainfall, precipitation, sea level pressure, snow, fog and hail. This is after dropping 
-                                        a number of weather variables that are highly correlated from the correlation matrix. The results indicate significance of 
-                                        these exogenous variables in explaining the price variations as seen from the p-values of 0.00 across the three commodities. 
-                                        The SARIMAX prediction also did well for Corn and Cotton prices as seen by the sufficiently high r2 score as opposed to the 
-                                        estimate gotten from wheat. (Yet to study the same applying AI techniques).
+          <a class="writing-row reveal" href="https://arxiv.org/abs/2501.04734" target="_blank" rel="noreferrer">
+            <span class="writing-type">ARXIV</span>
+            <strong>Generative Style Transfer for MRI Image Segmentation: A Case of Glioma Segmentation in Sub-Saharan Africa</strong>
+            <span class="writing-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-                                        <br><br>Keywords: SARIMAX, Weather Shocks, Price Volatility
-                                    </p>
-                                    <div class="row">
-                                        <a target="_blank" href="#">
-                                            <img class="portfolio-img" src="assets/weather.png">
 
-                                        </a>
-                                    </div>
 
-                                    <div class="row">
-                                        <div class="col-12 text-center">
-                                            <a target="_blank" href="https://towardsdatascience.com/the-misuse-of-data-and-statistics-3282a594d508" class="button btn portfolio-btn rounded-0"  style='background-color:#2FDEDB !important; color:#ffff; '>
-                                                <font style="vertical-align: inherit;">
-                                                    <font style="vertical-align: inherit;">Article</font></font></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
 
-                            <div class="col-12 col-md-5">
-                                <div class="text-center">
-                                        <a target="_blank" class="title-linkk" href="https://rpubs.com/Rancy/636078">
-                                            <h5>Crude Oil Price Modeling</h5>
-                                        </a>
-                                        <p class="project-des">
-                                        <br>
-                                        Energy remains an essential pillar for human livelihood for its necessity in sustainability and development of any current 
-                                        civilization. One of the main feature distinguishing it from most of the other commodities is the mean-reverting characteristic 
-                                        together with evident spikes and high volatility as seen for electricity and crude oil prices. A number of works have employed 
-                                        the Ornstein–Uhlenbeck process to model directly the dynamics over time of different commodity spot prices under reduced-form 
-                                        one-factor models (Ribeiro and Hodges, 2004). Nonetheless, in recent studies, crude oil spot price has also been modelled as 
-                                        a jump-diffusion process, as attributed to Merton (1976), as in Jorion (1988) and Ball & Torous (1983).
+    <section class="recognition-section" id="recognition">
+      <div class="section-shell section-block">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">SELECTED RECOGNITION</p>
+            <h2>Milestones that <em>shaped the work.</em></h2>
+          </div>
+          <p>
+            A small selection of conferences, programmes and awards that mark important
+            stages in my research journey.
+          </p>
+        </div>
 
-                                        <br><br>Keywords: Crude Oil Price Modeling, Jump-diffusion models, Poisson process
+        <div class="recognition-grid">
+          <article class="recognition-card reveal">
+            <span class="recognition-year">2024</span>
+            <h3>MICCAI 2024</h3>
+            <p>Paper accepted with a poster presentation in medical imaging research.</p>
+          </article>
 
-                                        </p>
-                                        <div class="row">
-                                            <a target="_blank" href="https://rpubs.com/Rancy/636078">
-                                                <img class="portfolio-img" src="assets/gas_price.png">
-                                            </a>
-                                        </div>
+          <article class="recognition-card reveal">
+            <span class="recognition-year">2023</span>
+            <h3>MICCAI Vancouver</h3>
+            <p>Received LACUNA Fund support to attend MICCAI and presented a poster.</p>
+          </article>
 
-                                        <div class="row">
-                                            <div class="col-12 text-center">
-                                                <a target="_blank" href="https://rpubs.com/Rancy/636078" class="button btn portfolio-btn rounded-0"  style='background-color:#2FDEDB !important; color:#ffff; '>
-                                                    <font style="vertical-align: inherit;">
-                                                        <font style="vertical-align: inherit;">Article</font></font></a>
-                                            </div>
-                                        </div>
-                                    </div>
-                            </div>
-                            <div class="col-12 col-md-5">
-                                <div class="text-center">
-                                    <a target="_blank" class="title-linkk" href="https://rpubs.com/Rancy/624898">
-                                        <h5>Carbon Emission Modeling</h5>
-                                    </a>
-                                    <p class="project-des">
-                                   <br>
-                                   Energy remains an essential pillar for human livelihood for its necessity in sustainability and development of any current 
-                                   civilization. Here, we derive the analytical solution to the stochastic differential equation for the Ornstein-Uhlenbeck process: 
-                                   dXt=κ(θ−Xt)dt+σdWt where the Wt is a standard wiener process, and κ>0, θ and σ>0 Motivated by the observation that θ is 
-                                   supposed to be the long-term mean of the process Xt, we can simplify the above SDE by introducing the change of variable; 
-                                   Yt=Xt−θ that subtracts off the mean. The Yt satisfies the SDE; dYt=dXt=−κYtdt+σdWt for this SDE, the process Yt is seen to 
-                                   have a drift towards zero value, at an exponential rate κ. This motivates the change of variables; Yt=e−κtZt ⇔ Zt=eκtYt, 
-                                   which should remove the drift.
+          <article class="recognition-card reveal">
+            <span class="recognition-year">2023</span>
+            <h3>Big Data Africa School</h3>
+            <p>Won both <strong>Most Progress</strong> and <strong>Best Team</strong>.</p>
+          </article>
 
-                                    <br><br>Keywords: O-U process, Carbon emission
+          <article class="recognition-card reveal">
+            <span class="recognition-year">2023</span>
+            <h3>SPARK Academy</h3>
+            <p>Accepted into the medical-imaging training programme.</p>
+          </article>
 
-                                    </p>
-                                    <div class="row">
-                                        <a target="_blank" href="https://rpubs.com/Rancy/624898">
-                                            <img class="portfolio-img" src="assets/emission.png">
-                                        </a>
-                                    </div>
+          <article class="recognition-card reveal">
+            <span class="recognition-year">2015</span>
+            <h3>PARTY5 Risk Management</h3>
+            <p>Paper accepted for presentation in Liverpool.</p>
+          </article>
 
-                                    <div class="row">
-                                        <div class="col-12 text-center">
-                                            <a target="_blank" href="https://rpubs.com/Rancy/624898" class="button btn portfolio-btn rounded-0"  style='background-color:#2FDEDB !important; color:#ffff; '>
-                                                <font style="vertical-align: inherit;">
-                                                    <font style="vertical-align: inherit;">Article</font></font></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+          <article class="recognition-card reveal">
+            <span class="recognition-year">ONGOING</span>
+            <h3>Mentoring</h3>
+            <p>Mentor with Coding Black Females, supporting students and early-career technologists.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-                            <div class="col-12 col-md-5">
-                                <div class="text-center">
-                                    <a target="_blank" class="title-linkk" href="#">
-                                        <h5>Stock Price Prediction</h5>
-                                    </a>
-                                    <p class="project-des">
-                                   <br>
-                                   This project is an attempt at forecasting the stock prices for Apple (AAPL), Microsoft (MSFT) and Meta (FB) with the use of the 
-                                   Long Short-Term Memory (LSTM) neural network. The data was extracted from Yahoo finance for daily, weekly and monthly intervals’. 
-                                   Apple and Microsoft stock prices covered the period from 01-01-1999 to 12-08-2022 while the Meta data available covers from 
-                                   19-05-2012 to 12-08-2022. The forecasting was done with use of the closing stock prices for the respective time frequency. The 
-                                   testing result confirm that our model is capable of tracing the evolution of opening prices for both assets. Future work on the topic 
-                                   could try more range of hyperparameter tuning (number of epochs and batch sizes) to get to the global minima of the loss 
-                                   function and check for any improbvements in the model accuracy. 
+    <section class="currently-section">
+      <div class="section-shell section-block">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">CURRENTLY</p>
+            <h2>A small window into <em>what has my attention.</em></h2>
+          </div>
+          <p>
+            The portfolio is the archive. This is the moving part.
+          </p>
+        </div>
 
-                                    <br><br>Keywords: Time Series, LSTM, RNN
+        <div class="currently-grid reveal">
+          <article>
+            <span>RESEARCHING</span>
+            <h3>Trustworthy multimodal AI</h3>
+            <p>Robustness, provenance, uncertainty and governance for systems that operate across modalities.</p>
+          </article>
+          <article>
+            <span>BUILDING</span>
+            <h3>Codex</h3>
+            <p>A personal knowledge OS for books, notes, ideas, search and AI-assisted retrieval.</p>
+          </article>
+          <article>
+            <span>THINKING ABOUT</span>
+            <h3>When should we trust uncertainty?</h3>
+            <p>Not merely whether a model is confident, but whether its confidence means what we think it means.</p>
+          </article>
+          <article>
+            <span>WRITING</span>
+            <h3>Technical notes & stories</h3>
+            <p>Machine learning, finance, research field notes, philosophy and whatever refuses to leave my head.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-                                    </p>
-                                    <div class="row">
-                                        <a target="_blank" href="#">
-                                            <img class="portfolio-img" src="assets/META_daily.png">
-                                        </a>
-                                    </div>
+    <section class="section-shell section-block editorial-writing" id="writing">
+      <div class="section-heading reveal">
+        <div>
+          <p class="eyebrow">WRITING</p>
+          <h2>I write to <em>understand things.</em></h2>
+        </div>
+        <p>
+          Technical notes, project stories and occasional field notes — on machine learning,
+          quantitative finance, research, people and the questions that stay with me.
+        </p>
+      </div>
 
-                                    <div class="row">
-                                        <div class="col-12 text-center">
-                                            <a target="_blank" href="#" class="button btn portfolio-btn rounded-0"  style='background-color:#2FDEDB !important; color:#ffff; '>
-                                                <font style="vertical-align: inherit;">
-                                                    <font style="vertical-align: inherit;">Article</font></font></a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-</section>
+      <div class="essay-grid">
+        <article class="essay-card reveal">
+          <a class="essay-card-link" href="https://rancychep.medium.com/numerical-methods-for-american-option-pricing-dbd8ef7574c5" target="_blank" rel="noreferrer">
+            <div class="essay-card-top">
+              <span class="essay-kicker">TECHNICAL NOTE</span>
+              <span class="essay-date">JAN 2023</span>
+            </div>
+            <div class="essay-number">01</div>
+            <h3>Numerical Methods for American Option Pricing</h3>
+            <p>
+              A practical exploration of binomial trees, finite-difference methods and Monte Carlo
+              approaches for valuing American options — an early thread in my continuing work on
+              computational finance and scientific machine learning.
+            </p>
+            <span class="essay-cta">Read on Medium <b>↗</b></span>
+          </a>
+        </article>
 
-<section id='footer'>
-                                    <footer class="py-5 bg-light" id="footerr" >
-                                        <div class="container text-center">
+        <article class="essay-card reveal">
+          <a class="essay-card-link" href="https://rancychep.medium.com/real-time-sign-language-detection-tensorflow-2-ssd-mobile-net-v2-85e0ed3e149c" target="_blank" rel="noreferrer">
+            <div class="essay-card-top">
+              <span class="essay-kicker">PROJECT STORY</span>
+              <span class="essay-date">MAY 2023</span>
+            </div>
+            <div class="essay-number">02</div>
+            <h3>Real-Time Sign Language Detection</h3>
+            <p>
+              Building a real-time sign-language detection pipeline with TensorFlow, SSD MobileNet V2
+              and OpenCV — from data collection and annotation through inference and practical limitations.
+            </p>
+            <span class="essay-cta">Read on Medium <b>↗</b></span>
+          </a>
+        </article>
 
-                                          <p class="text-secondary col-md-9 mx-auto">Don't be a stranger! Let's do coffee!.</p>
-                                          <hr class="my-5" >
-                                          <div class="mb-3">
-                                               <a href="https://twitter.com/rancy17" class="mx-1">
-                                                  <svg class="fill-current" width="30px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule: evenodd; clip-rule: evenodd; stroke-linejoin: round; stroke-miterlimit: 2;">
-                                                     <path id="Twitter" d="M24,12c0,6.627 -5.373,12 -12,12c-6.627,0 -12,-5.373 -12,-12c0,-6.627
-                                                        5.373,-12 12,-12c6.627,0 12,5.373 12,12Zm-6.465,-3.192c-0.379,0.168
-                                                        -0.786,0.281 -1.213,0.333c0.436,-0.262 0.771,-0.676
-                                                        0.929,-1.169c-0.408,0.242 -0.86,0.418 -1.341,0.513c-0.385,-0.411
-                                                        -0.934,-0.667 -1.541,-0.667c-1.167,0 -2.112,0.945 -2.112,2.111c0,0.166
-                                                        0.018,0.327 0.054,0.482c-1.754,-0.088 -3.31,-0.929
-                                                        -4.352,-2.206c-0.181,0.311 -0.286,0.674 -0.286,1.061c0,0.733 0.373,1.379
-                                                        0.94,1.757c-0.346,-0.01 -0.672,-0.106 -0.956,-0.264c-0.001,0.009
-                                                        -0.001,0.018 -0.001,0.027c0,1.023 0.728,1.877 1.694,2.07c-0.177,0.049
-                                                        -0.364,0.075 -0.556,0.075c-0.137,0 -0.269,-0.014 -0.397,-0.038c0.268,0.838
-                                                        1.048,1.449 1.972,1.466c-0.723,0.566 -1.633,0.904 -2.622,0.904c-0.171,0
-                                                        -0.339,-0.01 -0.504,-0.03c0.934,0.599 2.044,0.949 3.237,0.949c3.883,0
-                                                        6.007,-3.217 6.007,-6.008c0,-0.091 -0.002,-0.183 -0.006,-0.273c0.413,-0.298
-                                                        0.771,-0.67 1.054,-1.093Z"></path>
-                                                  </svg>
-                                               </a>
-                                               <a href="https://www.facebook.com/profile.php?id=100087553836210" class="w-6 mx-1">
-                                                  <svg class="fill-current" width="30px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule: evenodd; clip-rule: evenodd; stroke-linejoin: round; stroke-miterlimit: 2;">
-                                                     <path id="Facebook" d="M24,12c0,6.627 -5.373,12 -12,12c-6.627,0 -12,-5.373 -12,-12c0,-6.627
-                                                        5.373,-12 12,-12c6.627,0 12,5.373
-                                                        12,12Zm-11.278,0l1.294,0l0.172,-1.617l-1.466,0l0.002,-0.808c0,-0.422
-                                                        0.04,-0.648 0.646,-0.648l0.809,0l0,-1.616l-1.295,0c-1.555,0 -2.103,0.784
-                                                        -2.103,2.102l0,0.97l-0.969,0l0,1.617l0.969,0l0,4.689l1.941,0l0,-4.689Z"></path>
-                                                  </svg>
-                                               </a>
-                                               <a href="https://www.youtube.com/channel/UCjLZK2tUM8_m65UjXJCSy7g" class="w-6 mx-1">
-                                                  <svg class="fill-current" width="30px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule: evenodd; clip-rule: evenodd; stroke-linejoin: round; stroke-miterlimit: 2;">
-                                                     <g id="Layer_1">
-                                                        <circle id="Oval" cx="12" cy="12" r="12"></circle>
-                                                        <path id="Shape" d="M19.05,8.362c0,-0.062 0,-0.125 -0.063,-0.187l0,-0.063c-0.187,-0.562
-                                                           -0.687,-0.937 -1.312,-0.937l0.125,0c0,0 -2.438,-0.375 -5.75,-0.375c-3.25,0
-                                                           -5.75,0.375 -5.75,0.375l0.125,0c-0.625,0 -1.125,0.375
-                                                           -1.313,0.937l0,0.063c0,0.062 0,0.125 -0.062,0.187c-0.063,0.625 -0.25,1.938
-                                                           -0.25,3.438c0,1.5 0.187,2.812 0.25,3.437c0,0.063 0,0.125
-                                                           0.062,0.188l0,0.062c0.188,0.563 0.688,0.938 1.313,0.938l-0.125,0c0,0
-                                                           2.437,0.375 5.75,0.375c3.25,0 5.75,-0.375 5.75,-0.375l-0.125,0c0.625,0
-                                                           1.125,-0.375 1.312,-0.938l0,-0.062c0,-0.063 0,-0.125
-                                                           0.063,-0.188c0.062,-0.625 0.25,-1.937 0.25,-3.437c0,-1.5 -0.125,-2.813
-                                                           -0.25,-3.438Zm-4.634,3.927l-3.201,2.315c-0.068,0.068 -0.137,0.068
-                                                           -0.205,0.068c-0.068,0 -0.136,0 -0.204,-0.068c-0.136,-0.068 -0.204,-0.204
-                                                           -0.204,-0.34l0,-4.631c0,-0.136 0.068,-0.273 0.204,-0.341c0.136,-0.068
-                                                           0.272,-0.068 0.409,0l3.201,2.316c0.068,0.068 0.136,0.204
-                                                           0.136,0.34c0.068,0.136 0,0.273 -0.136,0.341Z" style="fill: rgb(255, 255, 255);"></path>
-                                                     </g>
-                                                  </svg>
-                                               </a>
-                                               <a href="https://www.linkedin.com/in/rancy-chepchirchir-06321341/" class="w-6 mx-1">
-                                                  <svg class="fill-current" width="30px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule: evenodd; clip-rule: evenodd; stroke-linejoin: round; stroke-miterlimit: 2;">
-                                                     <path id="Shape" d="M7.3,0.9c1.5,-0.6 3.1,-0.9 4.7,-0.9c1.6,0 3.2,0.3 4.7,0.9c1.5,0.6 2.8,1.5
-                                                        3.8,2.6c1,1.1 1.9,2.3 2.6,3.8c0.7,1.5 0.9,3 0.9,4.7c0,1.7 -0.3,3.2
-                                                        -0.9,4.7c-0.6,1.5 -1.5,2.8 -2.6,3.8c-1.1,1 -2.3,1.9 -3.8,2.6c-1.5,0.7
-                                                        -3.1,0.9 -4.7,0.9c-1.6,0 -3.2,-0.3 -4.7,-0.9c-1.5,-0.6 -2.8,-1.5
-                                                        -3.8,-2.6c-1,-1.1 -1.9,-2.3 -2.6,-3.8c-0.7,-1.5 -0.9,-3.1 -0.9,-4.7c0,-1.6
-                                                        0.3,-3.2 0.9,-4.7c0.6,-1.5 1.5,-2.8 2.6,-3.8c1.1,-1 2.3,-1.9
-                                                        3.8,-2.6Zm-0.3,7.1c0.6,0 1.1,-0.2 1.5,-0.5c0.4,-0.3 0.5,-0.8 0.5,-1.3c0,-0.5
-                                                        -0.2,-0.9 -0.6,-1.2c-0.4,-0.3 -0.8,-0.5 -1.4,-0.5c-0.6,0 -1.1,0.2
-                                                        -1.4,0.5c-0.3,0.3 -0.6,0.7 -0.6,1.2c0,0.5 0.2,0.9 0.5,1.3c0.3,0.4 0.9,0.5
-                                                        1.5,0.5Zm1.5,10l0,-8.5l-3,0l0,8.5l3,0Zm11,0l0,-4.5c0,-1.4 -0.3,-2.5
-                                                        -0.9,-3.3c-0.6,-0.8 -1.5,-1.2 -2.6,-1.2c-0.6,0 -1.1,0.2 -1.5,0.5c-0.4,0.3
-                                                        -0.8,0.8 -0.9,1.3l-0.1,-1.3l-3,0l0.1,2l0,6.5l3,0l0,-4.5c0,-0.6 0.1,-1.1
-                                                        0.4,-1.5c0.3,-0.4 0.6,-0.5 1.1,-0.5c0.5,0 0.9,0.2 1.1,0.5c0.2,0.3 0.4,0.8
-                                                        0.4,1.5l0,4.5l2.9,0Z"></path>
-                                                  </svg>
-                                               </a>
-                                               <a href="https://medium.com/@kosgeyrancy2" class="w-6 mx-1">
-                                                  <svg class="fill-current" width="30px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule: evenodd; clip-rule: evenodd; stroke-linejoin: round; stroke-miterlimit: 2;">
-                                                     <path id="Combined-Shape" d="M12,24c6.627,0 12,-5.373 12,-12c0,-6.627 -5.373,-12 -12,-12c-6.627,0
-                                                        -12,5.373 -12,12c0,6.627 5.373,12 12,12Zm6.591,-15.556l-0.722,0c-0.189,0
-                                                        -0.681,0.208 -0.681,0.385l0,6.422c0,0.178 0.492,0.323
-                                                        0.681,0.323l0.722,0l0,1.426l-4.675,0l0,-1.426l0.935,0l0,-6.655l-0.163,0l-2.251,8.081l-1.742,0l-2.222,-8.081l-0.168,0l0,6.655l0.935,0l0,1.426l-3.74,0l0,-1.426l0.519,0c0.203,0
-                                                        0.416,-0.145 0.416,-0.323l0,-6.422c0,-0.177 -0.213,-0.385
-                                                        -0.416,-0.385l-0.519,0l0,-1.426l4.847,0l1.583,5.704l0.042,0l1.598,-5.704l5.021,0l0,1.426Z"></path>
-                                                  </svg>
-                                               </a>
-                                            </div>
-                                          <p class="text-secondary">Copyright 2022. All rights reserved!</p>
-                                        </div>
-                                      </footer>
+        <article class="essay-card reveal">
+          <a class="essay-card-link" href="https://rancychep.medium.com/2023-deep-learning-indaba-dli-experience-bd74bc0e9bfb" target="_blank" rel="noreferrer">
+            <div class="essay-card-top">
+              <span class="essay-kicker">FIELD NOTES</span>
+              <span class="essay-date">SEP 2023</span>
+            </div>
+            <div class="essay-number">03</div>
+            <h3>2023 Deep Learning Indaba Experience</h3>
+            <p>
+              Reflections from Deep Learning Indaba in Ghana: a week of African AI research,
+              community, conversations and the kind of ideas that continue long after the conference ends.
+            </p>
+            <span class="essay-cta">Read on Medium <b>↗</b></span>
+          </a>
+        </article>
+      </div>
 
-                                    </section>
+      <div class="writing-footer reveal">
+        <p>
+          I have always liked putting ideas into words — sometimes to explain a model,
+          sometimes to remember a place, and sometimes simply to work out what I think.
+        </p>
+        <a class="button button-dark" href="https://rancychep.medium.com/" target="_blank" rel="noreferrer">
+          View all writing on Medium <span>↗</span>
+        </a>
+      </div>
+    </section>
 
-                    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.0/jquery.min.js"></script>
-                    <script src="js/index.js">
+
+    <section class="beyond-section" id="beyond">
+      <div class="section-shell section-block">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">BEYOND THE MODELS</p>
+            <h2>There is life outside <em>loss functions.</em></h2>
+          </div>
+          <p>
+            When I’m not training models or solving PDEs, you’ll find me reading, writing, playing the guitar, watching football, travelling, and chasing ideas that do not always fit neatly into a dataset.
+          </p>
+        </div>
+
+        <div class="beyond-layout reveal">
+          <figure class="beyond-photo">
+            <img src="assets/beyond-rancy.png" alt="Stylized portrait of Rancy playing guitar, blending music, creativity and technology" loading="lazy">
+            <figcaption>Research is part of the story. Curiosity is the larger one.</figcaption>
+          </figure>
+
+          <div class="beyond-notes">
+            <article>
+              <span>01 / MUSIC</span>
+              <h3>Strings, slowly learning.</h3>
+              <p>Music keeps a different kind of time — less measurable, still worth learning.</p>
+            </article>
+            <article>
+              <span>02 / BOOKS</span>
+              <h3>Ideas with long half-lives.</h3>
+              <p>Philosophy, literature, history and books that leave behind better questions.</p>
+            </article>
+            <article>
+              <span>03 / STORIES</span>
+              <h3>Writing to understand.</h3>
+              <p>Sometimes technical, sometimes personal, always an attempt to understand or remember.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-shell" id="contact">
+      <div class="contact-inner reveal">
+        <p class="eyebrow">LET’S TALK</p>
+        <h2>Good problems are rarely solved <em>alone.</em></h2>
+        <p>
+          I’m interested in conversations around trustworthy AI, AI safety, financial ML,
+          scientific machine learning, research collaborations and ambitious technical projects.
+        </p>
+
+        <div class="contact-actions">
+          <a class="button button-dark" href="mailto:">Start a conversation <span>↗</span></a>
+          <a class="text-link" href="https://uk.linkedin.com/in/rancy-chepchirchir-msc-06321341" target="_blank" rel="noreferrer">
+            LinkedIn <span>↗</span>
+          </a>
+          <a class="text-link" href="https://github.com/RancyChepchirchir" target="_blank" rel="noreferrer">
+            GitHub <span>↗</span>
+          </a>
+        </div>
+
+        <p class="coffee">Coffee is also an acceptable protocol.</p>
+      </div>
+    </section>
+  </main>
+
+
+  <div class="command-palette" id="command-palette" aria-hidden="true">
+    <div class="command-backdrop" data-command-close></div>
+    <div class="command-dialog" role="dialog" aria-modal="true" aria-labelledby="command-title">
+      <div class="command-search-wrap">
+        <span>⌘</span>
+        <input id="command-search" type="text" placeholder="Search this portfolio…" autocomplete="off" />
+        <kbd>ESC</kbd>
+      </div>
+      <div class="command-results" id="command-results">
+        <p class="command-group-label" id="command-title">NAVIGATE</p>
+        <a href="#research" data-command-item data-search="research papers publications">Research <span>↘</span></a>
+        <a href="#projects" data-command-item data-search="projects deepfake pinn deeponet sign language codex">Projects <span>↘</span></a>
+        <a href="#experience" data-command-item data-search="experience education career">Experience & Education <span>↘</span></a>
+        <a href="#recognition" data-command-item data-search="recognition awards miccai spark big data africa">Recognition <span>↘</span></a>
+        <a href="#publications" data-command-item data-search="publications papers techrxiv arxiv journal">Publications <span>↘</span></a>
+        <a href="#writing" data-command-item data-search="writing medium essays stories articles">Writing <span>↘</span></a>
+        <a href="https://github.com/RancyChepchirchir" target="_blank" rel="noreferrer" data-command-item data-search="github code repositories">GitHub <span>↗</span></a>
+        <a href="https://scholar.google.com/citations?hl=en&user=T390KrMAAAAJ" target="_blank" rel="noreferrer" data-command-item data-search="google scholar citations papers">Google Scholar <span>↗</span></a>
+      </div>
+      <div class="command-empty" hidden>No matching section yet.</div>
+    </div>
+  </div>
+
+  
+  <footer class="site-footer">
+    <div class="section-shell footer-grid">
+      <div class="footer-brand-block">
+        <a class="brand footer-brand" href="#top"><span>Rancy</span><em>.</em></a>
+        <p>AI researcher, data scientist and quantitative finance practitioner building reliable systems for problems that matter.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/RancyChepchirchir" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://uk.linkedin.com/in/rancy-chepchirchir-msc-06321341" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://scholar.google.com/citations?hl=en&user=T390KrMAAAAJ" target="_blank" rel="noreferrer">Scholar</a>
+          <a href="https://rancychep.medium.com/" target="_blank" rel="noreferrer">Medium</a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-heading">EXPLORE</p>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#writing">Writing</a>
+        <a href="#experience">Experience</a>
+        <a href="#recognition">Recognition</a>
+        <a href="#about">About</a>
+      </div>
+
+      <div>
+        <p class="footer-heading">RESOURCES</p>
+        <a href="assets/Rancy_Chepchirchir_CV.pdf" target="_blank" rel="noreferrer">CV (PDF)</a>
+        <a href="https://arxiv.org/abs/2501.04734" target="_blank" rel="noreferrer">arXiv Papers</a>
+        <a href="https://github.com/RancyChepchirchir" target="_blank" rel="noreferrer">GitHub Repositories</a>
+        <a href="https://rancychep.medium.com/" target="_blank" rel="noreferrer">Writing</a>
+      </div>
+
+      <div class="footer-quote">
+        <p class="footer-heading">THE PRINCIPLE</p>
+        <blockquote>
+          “The goal is not to build the most complex model, but the most reliable system for the problem that matters.”
+        </blockquote>
+      </div>
+    </div>
+    <div class="section-shell footer-bottom">
+      <span>© <span id="year"></span> Rancy Chepchirchir</span>
+      <span>Research · Build · Question · Repeat.</span>
+    </div>
+  </footer>
 
 </body>
 </html>
