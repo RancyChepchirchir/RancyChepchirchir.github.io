@@ -268,60 +268,112 @@
               <a href="https://arxiv.org/abs/2501.04734" target="_blank" rel="noreferrer">Read paper <span>↗</span></a>
             </div>
           </article>
-
-          <article class="project-card project-exhibit option-lab reveal">
-            <div class="project-body option-lab-copy">
-              <div class="project-meta"><span>PINNs</span><span>DeepONets</span><span>PDEs</span></div>
-              <h3>Option Pricing Laboratory</h3>
+          <article class="project-card project-exhibit quantlab-exhibit reveal">
+            <div class="project-body quantlab-copy">
+              <div class="project-meta">
+                <span>Computational Finance</span><span>Scientific ML</span><span>PINNs</span><span>FastAPI</span><span>Next.js</span>
+              </div>
+              <p class="quantlab-kicker">QUANTLAB / RESEARCH WORKSTATION</p>
+              <h3>QuantLab — Computational Finance &amp; Scientific ML Workstation</h3>
               <p>
-                A small interactive bridge between classical quantitative finance and scientific
-                machine learning. Change the market assumptions and watch the Black–Scholes
-                European call benchmark respond.
+                An interactive research environment connecting classical derivatives pricing with
+                scientific machine learning. QuantLab moves from Black–Scholes and CRR through
+                finite-difference solvers, Monte Carlo simulation and volatility calibration to
+                American-option PINNs, error topography and free-boundary analysis.
               </p>
-              <div class="option-result">
-                <span>MODEL PRICE</span>
-                <strong id="option-price">—</strong>
-                <small>European call · Black–Scholes benchmark</small>
+
+              <div class="evidence-strip quantlab-evidence">
+                <div><strong>4</strong><span>pricing paradigms</span></div>
+                <div><strong>SVI / SSVI</strong><span>volatility modelling</span></div>
+                <div><strong>500 → 4K</strong><span>PINN training study</span></div>
               </div>
-              <div class="equation-chip" aria-label="Black Scholes partial differential equation">
-                <span>BLACK–SCHOLES PDE</span>
-                <code>Vₜ + ½σ²S²Vₛₛ + rSVₛ − rV = 0</code>
+
+              <div class="mini-architecture quantlab-flow" aria-label="QuantLab research progression">
+                <span>Black–Scholes</span><i>→</i><span>CRR</span><i>→</i><span>Crank–Nicolson</span><i>→</i><span>PINN</span>
               </div>
-              <p class="option-note">
-                The live calculator uses the closed-form European call benchmark; my broader work
-                compares classical numerical solvers with PINNs and neural operators for PDE-based pricing.
-              </p>
+
+              <div class="project-links quantlab-links">
+                <!-- Replace these two URLs if your final deployment/repository slugs differ. -->
+                <a href="https://quantlab-production-38f0.up.railway.app" target="_blank" rel="noreferrer">
+                  Launch API <span>↗</span>
+                </a>
+                <a href="https://github.com/RancyChepchirchir/quantlab" target="_blank" rel="noreferrer">
+                  Source <span>↗</span>
+                </a>
+                <a href="docs/QuantLab_Technical_Report.pdf" target="_blank" rel="noreferrer">
+                  Technical report <span>↓</span>
+                </a>
+              </div>
             </div>
 
-            <div class="option-controls" aria-label="Interactive option pricing controls">
-              <label>
-                <span>Spot price <output id="spot-output">180</output></span>
-                <input id="spot" type="range" min="80" max="260" value="180" step="1">
-              </label>
-              <label>
-                <span>Strike <output id="strike-output">170</output></span>
-                <input id="strike" type="range" min="80" max="260" value="170" step="1">
-              </label>
-              <label>
-                <span>Volatility <output id="vol-output">28%</output></span>
-                <input id="vol" type="range" min="5" max="80" value="28" step="1">
-              </label>
-              <label>
-                <span>Maturity <output id="time-output">1.0 yr</output></span>
-                <input id="time" type="range" min="1" max="30" value="10" step="1">
-              </label>
-              <label>
-                <span>Risk-free rate <output id="rate-output">4.0%</output></span>
-                <input id="rate" type="range" min="0" max="12" value="4" step=".25">
-              </label>
+            <div class="quantlab-atlas" aria-label="Stylised preview of QuantLab American Option Surface Atlas">
+              <div class="atlas-head">
+                <div>
+                  <span class="atlas-overline">AMERICAN OPTION SURFACE ATLAS</span>
+                  <strong>Numerical methods × scientific ML</strong>
+                </div>
+                <span class="atlas-status"><i></i> RESEARCH BUILD</span>
+              </div>
 
-              <div class="price-curve" aria-hidden="true">
-                <svg viewBox="0 0 500 170" preserveAspectRatio="none">
-                  <line x1="0" y1="145" x2="500" y2="145"></line>
-                  <path id="option-curve" d=""></path>
-                  <circle id="option-point" cx="250" cy="80" r="5"></circle>
-                </svg>
-                <div class="curve-caption"><span>Lower spot</span><span>Current S</span><span>Higher spot</span></div>
+              <div class="atlas-grid">
+                <figure class="atlas-panel">
+                  <figcaption><span>01</span> CRR BINOMIAL</figcaption>
+                  <svg viewBox="0 0 260 150" preserveAspectRatio="none" aria-hidden="true">
+                    <g class="atlas-gridlines">
+                      <path d="M15 125 L245 125 M15 95 L245 95 M15 65 L245 65 M15 35 L245 35"/>
+                      <path d="M35 18 L35 137 M80 18 L80 137 M125 18 L125 137 M170 18 L170 137 M215 18 L215 137"/>
+                    </g>
+                    <path class="surface-fill surface-a" d="M15 122 C45 120 70 113 92 98 C117 80 134 50 157 38 C181 25 211 35 245 52 L245 137 L15 137 Z"/>
+                    <path class="surface-line" d="M15 122 C45 120 70 113 92 98 C117 80 134 50 157 38 C181 25 211 35 245 52"/>
+                    <path class="surface-line faint" d="M15 132 C52 124 88 111 119 91 C150 71 181 58 245 66"/>
+                  </svg>
+                </figure>
+
+                <figure class="atlas-panel">
+                  <figcaption><span>02</span> PROJECTED CN</figcaption>
+                  <svg viewBox="0 0 260 150" preserveAspectRatio="none" aria-hidden="true">
+                    <g class="atlas-gridlines">
+                      <path d="M15 125 L245 125 M15 95 L245 95 M15 65 L245 65 M15 35 L245 35"/>
+                      <path d="M35 18 L35 137 M80 18 L80 137 M125 18 L125 137 M170 18 L170 137 M215 18 L215 137"/>
+                    </g>
+                    <path class="surface-fill surface-b" d="M15 124 C52 121 77 112 101 94 C125 76 143 49 166 39 C190 29 215 37 245 55 L245 137 L15 137 Z"/>
+                    <path class="surface-line" d="M15 124 C52 121 77 112 101 94 C125 76 143 49 166 39 C190 29 215 37 245 55"/>
+                    <path class="boundary-line" d="M52 120 C78 111 101 97 122 80 C141 65 157 54 176 48"/>
+                  </svg>
+                </figure>
+
+                <figure class="atlas-panel">
+                  <figcaption><span>03</span> PINN V2</figcaption>
+                  <svg viewBox="0 0 260 150" preserveAspectRatio="none" aria-hidden="true">
+                    <g class="atlas-gridlines">
+                      <path d="M15 125 L245 125 M15 95 L245 95 M15 65 L245 65 M15 35 L245 35"/>
+                      <path d="M35 18 L35 137 M80 18 L80 137 M125 18 L125 137 M170 18 L170 137 M215 18 L215 137"/>
+                    </g>
+                    <path class="surface-fill surface-c" d="M15 123 C46 122 77 115 101 96 C126 77 145 51 166 41 C190 30 216 39 245 56 L245 137 L15 137 Z"/>
+                    <path class="surface-line" d="M15 123 C46 122 77 115 101 96 C126 77 145 51 166 41 C190 30 216 39 245 56"/>
+                    <path class="surface-line faint" d="M15 130 C52 127 87 114 116 94 C148 72 180 59 245 68"/>
+                  </svg>
+                </figure>
+
+                <figure class="atlas-panel atlas-error">
+                  <figcaption><span>04</span> |PINN − CN| ERROR</figcaption>
+                  <svg viewBox="0 0 260 150" preserveAspectRatio="none" aria-hidden="true">
+                    <g class="atlas-gridlines">
+                      <path d="M15 125 L245 125 M15 95 L245 95 M15 65 L245 65 M15 35 L245 35"/>
+                      <path d="M35 18 L35 137 M80 18 L80 137 M125 18 L125 137 M170 18 L170 137 M215 18 L215 137"/>
+                    </g>
+                    <path class="error-area" d="M15 127 C52 125 78 121 98 115 C117 109 126 82 139 73 C151 65 161 108 177 113 C196 120 217 124 245 126 L245 137 L15 137 Z"/>
+                    <path class="error-line" d="M15 127 C52 125 78 121 98 115 C117 109 126 82 139 73 C151 65 161 108 177 113 C196 120 217 124 245 126"/>
+                    <path class="boundary-line" d="M82 122 C101 110 119 94 139 73 C151 62 165 53 181 49"/>
+                  </svg>
+                </figure>
+              </div>
+
+              <div class="atlas-footer">
+                <span>S / K</span>
+                <span>τ = T − t</span>
+                <span>V(S, τ)</span>
+                <span>|E|</span>
               </div>
             </div>
           </article>
@@ -692,11 +744,10 @@
           </article>
           <article>
             <span>BUILDING</span>
-            <h3>Codex</h3>
+            <h3>QuantLab &amp; Codex</h3>
             <p>
-              A live personal knowledge operating system combining books,
-              research papers, writing, semantic search, knowledge graphs
-              and AI-assisted discovery.
+              Two evolving research systems: QuantLab for computational finance and scientific ML,
+              and Codex for books, papers, notes, semantic retrieval and connected ideas.
             </p>
           </article>
           <article>
@@ -863,7 +914,7 @@
       <div class="command-results" id="command-results">
         <p class="command-group-label" id="command-title">NAVIGATE</p>
         <a href="#research" data-command-item data-search="research papers publications">Research <span>↘</span></a>
-        <a href="#projects" data-command-item data-search="projects deepfake pinn deeponet sign language codex">Projects <span>↘</span></a>
+        <a href="#projects" data-command-item data-search="projects quantlab option pricing volatility surface atlas pinn deeponet deepfake sign language codex">Projects <span>↘</span></a>
         <a href="#experience" data-command-item data-search="experience education career">Experience & Education <span>↘</span></a>
         <a href="#recognition" data-command-item data-search="recognition awards miccai spark big data africa">Recognition <span>↘</span></a>
         <a href="#publications" data-command-item data-search="publications papers techrxiv arxiv journal">Publications <span>↘</span></a>

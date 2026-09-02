@@ -2300,3 +2300,283 @@ html[data-theme="light"] .essay-card {
 
 .not-found{min-height:100vh;display:grid;place-items:center;padding:40px;background:radial-gradient(circle at 70% 30%,rgba(86,184,255,.08),transparent 30%),var(--bg)}
 .not-found>div{max-width:850px}.not-found h1{font:500 clamp(54px,8vw,105px)/.94 var(--sans);letter-spacing:-.055em;margin:18px 0 24px}.not-found h1 em{color:var(--accent-soft);font-style:normal}.not-found>div>p:not(.eyebrow){color:var(--muted);font-size:18px;margin-bottom:32px}
+
+
+/* =========================
+   V2.9 — QuantLab featured exhibit
+   ========================= */
+
+.quantlab-exhibit {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: .88fr 1.12fr;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(232,166,58,.07), transparent 28%),
+    linear-gradient(135deg, #07121b, #0b1722);
+  border-color: rgba(86,184,255,.16);
+}
+
+.quantlab-copy {
+  padding: clamp(30px, 4vw, 48px);
+  border-right: 1px solid rgba(255,255,255,.08);
+}
+
+.quantlab-kicker {
+  margin: 30px 0 8px !important;
+  color: var(--accent-soft) !important;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+
+.quantlab-exhibit .project-body h3 {
+  max-width: 680px;
+  font-size: clamp(36px, 4vw, 58px);
+  line-height: .98;
+  letter-spacing: -.035em;
+}
+
+.quantlab-evidence {
+  margin-top: 30px;
+}
+
+.quantlab-evidence div {
+  background: rgba(5,13,20,.72);
+}
+
+.quantlab-evidence strong {
+  color: var(--ink);
+}
+
+.quantlab-flow {
+  margin-top: 4px;
+}
+
+.quantlab-flow i {
+  color: var(--accent-soft);
+  font-style: normal;
+}
+
+.quantlab-links {
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.quantlab-links a:first-child {
+  color: var(--accent-soft);
+}
+
+.quantlab-atlas {
+  min-width: 0;
+  padding: clamp(24px, 3vw, 38px);
+  background:
+    radial-gradient(circle at 78% 16%, rgba(86,184,255,.10), transparent 26%),
+    radial-gradient(circle at 28% 78%, rgba(93,215,223,.07), transparent 28%),
+    #050d14;
+}
+
+.atlas-head,
+.atlas-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.atlas-head {
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255,255,255,.09);
+}
+
+.atlas-overline {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--blue);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+
+.atlas-head strong {
+  display: block;
+  color: #dfe9ef;
+  font: 400 clamp(17px, 1.6vw, 23px)/1.1 var(--serif);
+}
+
+.atlas-status {
+  flex: 0 0 auto;
+  color: #8396a3;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.atlas-status i {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: #72d59a;
+  box-shadow: 0 0 0 4px rgba(114,213,154,.09);
+}
+
+.atlas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.atlas-panel {
+  min-width: 0;
+  margin: 0;
+  padding: 12px 12px 8px;
+  border: 1px solid rgba(86,184,255,.12);
+  background:
+    linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px),
+    rgba(7,18,27,.72);
+  background-size: 20px 20px;
+  transition: transform .25s ease, border-color .25s ease, background .25s ease;
+}
+
+.atlas-panel:hover {
+  transform: translateY(-3px);
+  border-color: rgba(232,166,58,.42);
+  background-color: rgba(10,25,37,.92);
+}
+
+.atlas-panel figcaption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 7px;
+  color: #91a5b2;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: .11em;
+}
+
+.atlas-panel figcaption span {
+  color: var(--accent-soft);
+}
+
+.atlas-panel svg {
+  display: block;
+  width: 100%;
+  height: 145px;
+  overflow: visible;
+}
+
+.atlas-gridlines path {
+  fill: none;
+  stroke: rgba(151,176,194,.09);
+  stroke-width: .8;
+  vector-effect: non-scaling-stroke;
+}
+
+.surface-fill {
+  opacity: .30;
+}
+
+.surface-a { fill: #56b8ff; }
+.surface-b { fill: #5dd7df; }
+.surface-c { fill: #e8a63a; }
+
+.surface-line,
+.error-line,
+.boundary-line {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+
+.surface-line {
+  stroke: #7ed0ff;
+  stroke-width: 1.7;
+}
+
+.surface-line.faint {
+  stroke: rgba(93,215,223,.48);
+  stroke-width: 1;
+}
+
+.boundary-line {
+  stroke: #f0bd63;
+  stroke-width: 1.4;
+  stroke-dasharray: 4 3;
+}
+
+.error-area {
+  fill: rgba(232,166,58,.18);
+}
+
+.error-line {
+  stroke: #f0bd63;
+  stroke-width: 1.8;
+}
+
+.atlas-footer {
+  padding-top: 13px;
+  border-top: 1px solid rgba(255,255,255,.08);
+  color: #607784;
+  font: 10px/1 var(--serif);
+}
+
+html[data-theme="light"] .quantlab-exhibit {
+  background:
+    radial-gradient(circle at 12% 20%, rgba(182,107,33,.07), transparent 28%),
+    var(--surface);
+  border-color: var(--line);
+}
+
+html[data-theme="light"] .quantlab-copy {
+  border-right-color: var(--line);
+}
+
+html[data-theme="light"] .quantlab-atlas {
+  background:
+    radial-gradient(circle at 78% 16%, rgba(39,111,156,.10), transparent 26%),
+    #17222a;
+}
+
+@media (max-width: 980px) {
+  .quantlab-exhibit {
+    grid-template-columns: 1fr;
+  }
+
+  .quantlab-copy {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+}
+
+@media (max-width: 740px) {
+  .quantlab-exhibit {
+    grid-column: auto;
+  }
+
+  .quantlab-copy,
+  .quantlab-atlas {
+    padding: 24px 20px;
+  }
+
+  .quantlab-exhibit .project-body h3 {
+    font-size: 37px;
+  }
+
+  .atlas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .atlas-panel svg {
+    height: 135px;
+  }
+
+  .atlas-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
